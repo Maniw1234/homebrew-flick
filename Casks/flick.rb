@@ -1,12 +1,13 @@
-# Flick for Homebrew (this tap: Maniw1234/homebrew-flick):
+# Flick for Homebrew, from the personal tap Maniw1234/homebrew-flick (where this file goes as Casks/flick.rb):
 #   brew install --cask maniw1234/flick/flick
-# The version and checksums come from a signed release: node packaging/update.js <version> (packaging/README.md).
+# The version and checksums come from a signed release: node packaging/update.js <version> (packaging/README.md),
+# which leaves them as they are for a release without Mac disk images.
 cask "flick" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "1b1f5e6a8d83abf8fdc18b7274cb23fe635c3e9e3fca63a6effa5887f2ac5ed4",
-         intel: "02f20cf2e31f73401675df1c14e29540de22272db376496a0f11a4d2f5be2b47"
+  version "2.1.0"
+  sha256 arm:   "897f121b987a3b9951aa71e07ce87650107720a1cca33443757663438657ad39",
+         intel: "379cd54b465afe1c9990b03d4a639dc983066607c492ebfbed61bf23c00b9c2c"
 
   url "https://github.com/Maniw1234/flick/releases/download/v#{version}/Flick-mac-#{arch}.dmg"
   name "Flick"
